@@ -1,0 +1,70 @@
+.orders-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 50px;
+  background: #1e1e1e;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.589);
+  align-items: center;
+  max-width: max-content;
+  margin: 0 auto;
+}
+
+/* ===== Inputs & Textarea ===== */
+
+.orders-form__input,
+.orders-form__textarea {
+  width: 100%;
+  max-width: 20rem;
+  padding: 10px 12px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #333;
+  background: #ffffff;
+  color: #000000ad;
+  outline: none;
+  font-family: inherit;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.orders-form__textarea {
+  resize: none;
+  min-height: 80px;
+}
+
+.orders-form__input::placeholder,
+.orders-form__textarea::placeholder {
+  color: #888;
+}
+
+.orders-form__input:focus,
+.orders-form__textarea:focus {
+  border-color: #4f9cff;
+  box-shadow: 0 0 0 2px rgba(79, 156, 255, 0.25);
+}
+
+/* ===== Button ===== */
+
+.orders-form__button {
+  margin-top: 6px;
+  width: 100%;
+  max-width: 20rem;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  background: #4f9cff;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.orders-form__button:hover {
+  background: #3a87e0;
+}
+
+.orders-form__button:active {
+  transform: scale(0.97);
+}

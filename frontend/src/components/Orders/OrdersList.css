@@ -1,0 +1,156 @@
+.orders-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ===== Item ===== */
+
+.orders-list__item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  background-color: #1f1f1f;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+}
+
+/* ===== Info ===== */
+
+.orders-list__info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.orders-list__id-wrapper {
+  width: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.orders-list__id {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 30px;
+  color: #ffffff;
+  margin: 10px;
+}
+
+.orders-list__content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.orders-list__date {
+  font-size: 15px;
+  color: #8a8a8a;
+}
+
+.orders-list__cliente {
+  font-size: 15px;
+  font-weight: 600;
+  color: #f1f1f1;
+}
+
+.orders-list__producto {
+  font-size: 13px;
+  color: #bdbdbd;
+
+  max-width: 100%;
+  overflow: hidden;
+
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+
+  line-height: 1.4;
+  white-space: pre-wrap;
+}
+
+/* ===== Actions ===== */
+
+.orders-list__actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* ===== Estado (select) ===== */
+
+.orders-list__estado {
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 20px;
+  text-transform: capitalize;
+  white-space: nowrap;
+  border: none;
+  outline: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.orders-list__estado option {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* ===== Modificadores por estado ===== */
+
+.orders-list__estado--pendiente {
+  background-color: rgba(255, 193, 7, 0.15);
+  color: #ffc107;
+}
+
+.orders-list__estado--en_proceso {
+  background-color: rgba(79, 156, 255, 0.15);
+  color: #4f9cff;
+}
+
+.orders-list__estado--entregado {
+  background-color: rgba(76, 175, 80, 0.15);
+  color: #4caf50;
+}
+
+/* ===== Delete ===== */
+
+.orders-list__delete {
+  background: none;
+  border: none;
+  color: #ff6b6b;
+  font-size: 16px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.orders-list__delete:hover {
+  color: #ff3b3b;
+}
+
+@media (max-width: 640px) {
+  .orders-list__item {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .orders-list__id-wrapper {
+    justify-content: flex-start;
+  }
+
+  .orders-list__id {
+    font-size: 18px;
+  }
+
+  .orders-list__actions {
+    justify-content: space-between;
+  }
+}
+
